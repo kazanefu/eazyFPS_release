@@ -1,0 +1,15 @@
+{
+  "latest": {
+    "version": "0.6.0",
+    "assets": [
+      {
+        "name": "EasyFPS",
+        "url": "https://github.com/kazanefu/eazyFPS_release/releases/download/v0.6.0/eazyFPS.zip",
+        "type": "zip",
+        "sha256": "sha256:a50fb99029112eb3965cf818cc21f2601868209562ecb72ea51af054355429cc",
+        "entry_point": "easyFPS6.exe"
+      }
+    ],
+    "channel": "stable"
+  }
+}
